@@ -6,7 +6,7 @@ Few things need to be considered when changing TransScript source code:
 
 For instance, take the rule translating TransScript rule construct, in which the TransScript syntax has been slightly change from 'rule' to 'newrule' :
 
-  rule NDecl(decl⟦ newrulename ##constructor ##args? → ##term* ⟧)
+  rule NDecl(decl⟦ newrule ##constructor ##args? → ##term* ⟧)
   → ...
  
 The TransScript source code still uses the old syntax, but the embedded TransScript syntax uses the new syntax.
