@@ -3,6 +3,7 @@ TransScript is self-hosted: its source code is compiled using a previous TransSc
 Few things need to be considered when changing TransScript source code:
 * The syntax is the one from the ALPHA build
 * The embedded syntax is the one from the dev
+* The runtime is the one from the ALPHA build when generating the new compiler. However the generated compiler is compiled against the new runtime (instead of the one in the ALPHA build) so it is critical to only make backward compatible changes
 
 For instance, take the rule translating TransScript rule construct, in which the TransScript syntax has been slightly change from 'rule' to 'newrule' :
 
