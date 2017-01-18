@@ -25,6 +25,7 @@ Then to generate the html files, use this command:
 
 which should produce some html files in doc/sphinx/build/html.
 
-To publish, just push changes to the gh-pages branch:
+To publish, just commit and push changes to the gh-pages branch:
 
+    toscadoc/build/html$ git commit -a
     toscadoc/build/html$ git push
