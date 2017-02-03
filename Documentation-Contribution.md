@@ -9,7 +9,7 @@ Sphinx file format is ReStructuredText, which is explained on their website: htt
 
 The documentation source code has its own project [toscadoc](https://github.com/tosca-lang/toscadoc). In order to make changes to it, you first need to make a toscadoc clone on your local machine:
 
-    git clone https://github.com/tosca/toscadoc.git toscadoc
+    git clone https://github.com/tosca-lang/toscadoc.git toscadoc
 
 For publishing on github pages, the best is to checkout the gh-pages branch as a build subdirectory, like this:
 
